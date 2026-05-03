@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dear Chelsea Vania</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Dancing+Script&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #4b0d0d;
+      overflow: hidden;
+      color: white;
+    }
+
+    /* VIDEO */
+    .video-bg {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.35;
+      z-index: -1;
+    }
+
+    /* OVERLAY */
+    .overlay {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: rgba(75, 13, 13, 0.7);
+    }
+
+    .content {
+      position: relative;
+      height: 100vh;
+      padding: 40px;
+    }
+
+    /* JUDUL (LATIN BIASA, CLEAN) */
+    h2 {
+      text-align: center;
+      font-size: 28px;
+      letter-spacing: 3px;
+      font-weight: 500;
+      margin-bottom: 40px;
+    }
+
+    /* LIRIK (TULISAN TANGAN) */
+    .lyrics {
+      font-family: 'Dancing Script', cursive;
+      font-size: 26px;
+      line-height: 1.8;
+      max-width: 700px;
+      text-align: left;
+      margin: auto;
+    }
+
+    .lyrics span {
+      display: block;
+      opacity: 0;
+      animation: fadeIn 1.5s forwards;
+    }
+
+    /* DELAY */
+    .lyrics span:nth-child(1) { animation-delay: 1s; }
+    .lyrics span:nth-child(2) { animation-delay: 3s; }
+    .lyrics span:nth-child(3) { animation-delay: 5s; }
+    .lyrics span:nth-child(4) { animation-delay: 7s; }
+    .lyrics span:nth-child(5) { animation-delay: 9s; }
+    .lyrics span:nth-child(6) { animation-delay: 11s; }
+    .lyrics span:nth-child(7) { animation-delay: 13s; }
+    .lyrics span:nth-child(8) { animation-delay: 15s; }
+    .lyrics span:nth-child(9) { animation-delay: 17s; }
+    .lyrics span:nth-child(10) { animation-delay: 19s; }
+    .lyrics span:nth-child(11) { animation-delay: 21s; }
+    .lyrics span:nth-child(12) { animation-delay: 23s; }
+    .lyrics span:nth-child(13) { animation-delay: 25s; }
+    .lyrics span:nth-child(14) { animation-delay: 27s; }
+    .lyrics span:nth-child(15) { animation-delay: 29s; }
+    .lyrics span:nth-child(16) { animation-delay: 31s; }
+    .lyrics span:nth-child(17) { animation-delay: 33s; }
+    .lyrics span:nth-child(18) { animation-delay: 35s; }
+    .lyrics span:nth-child(19) { animation-delay: 37s; }
+    .lyrics span:nth-child(20) { animation-delay: 39s; }
+    .lyrics span:nth-child(21) { animation-delay: 41s; }
+    .lyrics span:nth-child(22) { animation-delay: 43s; }
+    .lyrics span:nth-child(23) { animation-delay: 45s; }
+    .lyrics span:nth-child(24) { animation-delay: 47s; }
+    .lyrics span:nth-child(25) { animation-delay: 49s; }
+    .lyrics span:nth-child(26) { animation-delay: 51s; }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    /* BUTTON */
+    .start-btn {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+      cursor: pointer;
+    }
+
+    .start-btn span {
+      background: #7a1c1c;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 14px;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- BUTTON -->
+  <div class="start-btn" onclick="startApp()">
+    <span>TAP TO START</span>
+  </div>
+
+  <!-- VIDEO -->
+  <video autoplay muted loop class="video-bg">
+    <source src="tree.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <!-- AUDIO -->
+  <audio id="music" loop>
+    <source src="sorryy.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <h2>Chelsea Vania</h2>
+
+    <div class="lyrics">
+      <span>Sejak itu,</span>
+      <span>sunyi tidak lagi sekadar jeda</span>
+      <span>ia menjelma ruang yang kutata ulang</span>
+      <span>dengan kehati-hatian yang nyaris ritual,</span>
+      <span>bukan untuk meniadakan siapa pun,</span>
+      <span>melainkan agar tak ada lagi yang tercerabut</span>
+      <span>dari akar yang belum sempat kukenal utuh.</span>
+
+      <span>Ada saat-saat</span>
+      <span>di mana jemari ini berpendar ke arah yang nyaris,</span>
+      <span>menyentuh kemungkinan yang menggantung</span>
+      <span>di antara ada dan tiada,</span>
+      <span>namun selalu kutarik kembali</span>
+      <span>dengan kesadaran yang tak bersuara</span>
+      <span>seperti ingatan purba</span>
+      <span>yang hafal luka tanpa perlu mengulangnya.</span>
+
+      <span>Di balik permukaan yang tampak tenang,</span>
+      <span>terdapat riuh yang telah kupelintir menjadi diam,</span>
+      <span>bukan karena ia usai,</span>
+      <span>melainkan karena aku menolak</span>
+      <span>memberinya bentuk yang dapat tinggal.</span>
+
+      <span>Segala yang mendekat</span>
+      <span>kini hanya berputar di ambang,</span>
+      <span>tak pernah benar-benar masuk,</span>
+      <span>tak pernah benar-benar pergi</span>
+      <span>sebuah orbit yang sengaja kupertahankan</span>
+      <span>agar tidak ada pusat yang lagi-lagi runtuh</span>
+    </div>
+  </div>
+
+  <script>
+    function startApp() {
+      document.querySelector(".start-btn").style.display = "none";
+      document.getElementById("music").play();
+    }
+  </script>
+
+</body>
+</html>
